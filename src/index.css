@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f1f1;
+}
+
+.mobile-app {
+  width: 375px;
+  height: 812px;
+  margin: auto;
+  background: #f7f8f9;
+  position: relative;
+}
+
+.bottom-content {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  padding: 20px;
+}
+
+.bottom-content h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.bottom-content p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #6c25ff;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #cebafb;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-page {
+  background: #f7f8f9;
+}
+
+.form-container {
+  padding: 30px 20px;
+}
+
+.form-container h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.form-container p {
+  color: #777;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #c4c4c4;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-container {
+  padding: 24px 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-container h1 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.agency-section {
+  margin-top: 10px;
+}
+
+.agency-section p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.radio-group {
+  display: flex;
+  gap: 30px;
+}
+
+.create-account-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #6c25ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  background: #f1f1f1;
+}
+
+.mobile-app {
+  width: 375px;
+  height: 812px;
+  margin: 0 auto;
+  background: #f7f8f9;
+  position: relative;
+}
+
+/* HOME PAGE */
+
+.bottom-content {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  padding: 20px;
+}
+
+.bottom-content h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1d2226;
+  margin-bottom: 10px;
+}
+
+.bottom-content p {
+  color: #6c757d;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  background: #6c25ff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.secondary-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  background: #cebafb;
+  color: #1d2226;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* LOGIN PAGE */
+
+.login-page {
+  background: #f7f8f9;
+}
+
+.form-container {
+  padding: 40px 20px;
+}
+
+.form-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1d2226;
+  margin-bottom: 14px;
+}
+
+.form-container p {
+  color: #6c757d;
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.form-container input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  margin-bottom: 16px;
+  border: 1px solid #d7d7d7;
+  border-radius: 6px;
+  outline: none;
+  background: white;
+}
+
+.login-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  background: #cbcbcb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* REGISTER PAGE */
+
+.register-container {
+  padding: 24px 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1d2226;
+  margin-bottom: 24px;
+}
+
+.register-container input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  margin-bottom: 14px;
+  border: 1px solid #d7d7d7;
+  border-radius: 6px;
+  outline: none;
+}
+
+.agency-section {
+  margin-top: 10px;
+}
+
+.agency-section p {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.radio-group {
+  display: flex;
+  gap: 30px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.create-account-btn {
+  margin-top: auto;
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  background: #6c25ff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ACCOUNT PAGE */
+
+.account-page {
+  background: #f7f8f9;
+}
+
+.account-header {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.account-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.profile-image {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-section h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.profile-section p {
+  font-size: 14px;
+  color: #555;
+}
+
+.account-description {
+  padding: 0 20px 20px;
+  border-bottom: 1px dashed #d9d9d9;
+}
+
+.account-description p {
+  line-height: 1.7;
+  color: #1d2226;
+  font-size: 14px;
+}
